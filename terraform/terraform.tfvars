@@ -1,0 +1,5 @@
+cluster_role_name = "Your-cluster-role-name"
+node_role_name    = "Your-node-role-name"
+db_name     = "your-db-name"
+db_username = "your-db-username"
+db_password = "your-db-password"
